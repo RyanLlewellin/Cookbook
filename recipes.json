@@ -661,5 +661,204 @@
     "prep_time_minutes": null,
     "cook_time_minutes": null,
     "total_time_minutes": 5
+  },
+  {
+    "title": "Chicken Burrito Bowl",
+    "slug": "chicken-burrito-bowl",
+    "category": "Lunch",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 680–775 kcal and 65–85 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "black beans",
+      "salsa",
+      "lettuce",
+      "cheese"
+    ],
+    "url": "./lunch/chicken-burrito-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 6,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "Steak and Potato Bowl",
+    "slug": "steak-and-potato-bowl",
+    "category": "Dinner",
+    "description": "Check steak sauce for soy sauce before using. Dillon Swinney (@builtbydillonn) estimates 550–650 kcal and 55–75 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "sirloin",
+      "roasted potatoes",
+      "green beans",
+      "steak sauce"
+    ],
+    "url": "./dinner/steak-and-potato-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 4,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "Teriyaki Chicken Bowl",
+    "slug": "teriyaki-chicken-bowl",
+    "category": "Dinner",
+    "description": "Soy alert. Teriyaki often contains soy sauce. Omit it or choose a verified soy-free version. Dillon Swinney (@builtbydillonn) estimates 550–640 kcal and 60–80 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "chicken",
+      "jasmine rice",
+      "broccoli",
+      "light teriyaki sauce"
+    ],
+    "url": "./dinner/teriyaki-chicken-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 4,
+    "prep_time_minutes": 4,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 4
+  },
+  {
+    "title": "Taco Bowl",
+    "slug": "taco-bowl",
+    "category": "Lunch",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 520–605 kcal and 45–55 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "93/7 ground beef",
+      "rice",
+      "pico de gallo",
+      "lettuce",
+      "Greek yogurt"
+    ],
+    "url": "./lunch/taco-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 5,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "Shrimp Fajita Bowl",
+    "slug": "shrimp-fajita-bowl",
+    "category": "Dinner",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 475–530 kcal and 45–60 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "shrimp",
+      "rice",
+      "peppers",
+      "onions",
+      "salsa"
+    ],
+    "url": "./dinner/shrimp-fajita-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 5,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "Salmon Rice Bowl",
+    "slug": "salmon-rice-bowl",
+    "category": "Dinner",
+    "description": "Contains soy sauce. Omit it for a soy sauce allergy. Dillon Swinney (@builtbydillonn) estimates 585–700 kcal and 40–55 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "salmon",
+      "rice",
+      "cucumber",
+      "soy sauce",
+      "sriracha"
+    ],
+    "url": "./dinner/salmon-rice-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 5,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "Turkey Burger Bowl",
+    "slug": "turkey-burger-bowl",
+    "category": "Dinner",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 480–565 kcal and 35–45 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "ingredients": [
+      "93/7 ground turkey",
+      "air-fried potatoes",
+      "pickles",
+      "lettuce",
+      "mustard",
+      "ketchup"
+    ],
+    "url": "./dinner/turkey-burger-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 6,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "No-Cook Rotisserie Chicken Bowl",
+    "slug": "no-cook-rotisserie-chicken-bowl",
+    "category": "Lunch",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 510–605 kcal and 55–70 g protein per bowl.",
+    "ingredients": [
+      "rotisserie chicken",
+      "microwave rice",
+      "greens",
+      "hot sauce"
+    ],
+    "url": "./lunch/no-cook-rotisserie-chicken-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 4,
+    "prep_time_minutes": 3,
+    "cook_time_minutes": 2,
+    "total_time_minutes": 5
+  },
+  {
+    "title": "Egg Scramble Bowl",
+    "slug": "egg-scramble-bowl",
+    "category": "Breakfast",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 490 kcal and 45 g protein per bowl. Timing assumes prepared potatoes.",
+    "ingredients": [
+      "eggs",
+      "egg whites",
+      "potatoes",
+      "peppers",
+      "salsa"
+    ],
+    "url": "./breakfast/egg-scramble-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 5,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 8,
+    "total_time_minutes": 13
+  },
+  {
+    "title": "Greek Yogurt Bowl",
+    "slug": "greek-yogurt-bowl",
+    "category": "Breakfast",
+    "description": "With protein powder, the creator estimates 455 kcal and 50 g protein. Dillon Swinney (@builtbydillonn) estimates 335 kcal and 25 g protein per bowl.",
+    "ingredients": [
+      "nonfat Greek yogurt",
+      "berries",
+      "honey",
+      "granola",
+      "protein powder"
+    ],
+    "url": "./breakfast/greek-yogurt-bowl/",
+    "image": null,
+    "difficulty": "Easy",
+    "ingredient_count": 4,
+    "prep_time_minutes": 3,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 3
   }
 ]
