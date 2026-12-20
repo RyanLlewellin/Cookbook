@@ -2734,5 +2734,729 @@
     "image": "assets/maple-cinnamon-protein-smoothie-illustration.svg",
     "schema_version": 2,
     "ingredient_count": 7
+  },
+  {
+    "title": "Chicken Burrito Bowl",
+    "slug": "chicken-burrito-bowl",
+    "category": "Lunch",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 680–775 kcal and 65–85 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 1
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz chicken",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "rice",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup rice"
+      },
+      {
+        "name": "black beans",
+        "quantity": 0.5,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "½ cup black beans"
+      },
+      {
+        "name": "salsa",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "salsa"
+      },
+      {
+        "name": "lettuce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "lettuce"
+      },
+      {
+        "name": "cheese",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "a little cheese",
+        "note": "a little"
+      }
+    ],
+    "instructions": [
+      "Layer the cooked rice and black beans in a bowl. Add the cooked chicken.",
+      "Top with lettuce, salsa and a little cheese."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 6
+  },
+  {
+    "title": "Steak and Potato Bowl",
+    "slug": "steak-and-potato-bowl",
+    "category": "Dinner",
+    "description": "Check steak sauce for soy sauce before using. Dillon Swinney (@builtbydillonn) estimates 550–650 kcal and 55–75 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 2
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "sirloin",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz sirloin",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "roasted potatoes",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup roasted potatoes"
+      },
+      {
+        "name": "green beans",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "green beans"
+      },
+      {
+        "name": "steak sauce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "steak sauce"
+      }
+    ],
+    "instructions": [
+      "Arrange the roasted potatoes and prepared green beans side by side.",
+      "Slice the cooked sirloin over the potatoes and finish with steak sauce."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 4
+  },
+  {
+    "title": "Teriyaki Chicken Bowl",
+    "slug": "teriyaki-chicken-bowl",
+    "category": "Dinner",
+    "description": "Soy alert. Teriyaki often contains soy sauce. Omit it or choose a verified soy-free version. Dillon Swinney (@builtbydillonn) estimates 550–640 kcal and 60–80 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 3
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 4,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 4,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "chicken",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz chicken",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "jasmine rice",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup jasmine rice"
+      },
+      {
+        "name": "broccoli",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "broccoli"
+      },
+      {
+        "name": "light teriyaki sauce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "light teriyaki sauce",
+        "note": "check for soy sauce"
+      }
+    ],
+    "instructions": [
+      "Spoon cooked jasmine rice into a bowl and add broccoli and cooked chicken.",
+      "Finish with the teriyaki sauce if suitable."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 4
+  },
+  {
+    "title": "Taco Bowl",
+    "slug": "taco-bowl",
+    "category": "Lunch",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 520–605 kcal and 45–55 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 4
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "93/7 ground beef",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz 93/7 ground beef",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "rice",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup rice"
+      },
+      {
+        "name": "pico de gallo",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "pico de gallo"
+      },
+      {
+        "name": "lettuce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "lettuce"
+      },
+      {
+        "name": "Greek yogurt",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "Greek yogurt"
+      }
+    ],
+    "instructions": [
+      "Spoon the cooked ground beef over cooked rice.",
+      "Add lettuce and pico de gallo, then top with Greek yogurt in place of sour cream."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 5
+  },
+  {
+    "title": "Shrimp Fajita Bowl",
+    "slug": "shrimp-fajita-bowl",
+    "category": "Dinner",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 475–530 kcal and 45–60 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 5
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "shrimp",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz shrimp",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "rice",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup rice"
+      },
+      {
+        "name": "peppers",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "peppers"
+      },
+      {
+        "name": "onions",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "onions"
+      },
+      {
+        "name": "salsa",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "salsa"
+      }
+    ],
+    "instructions": [
+      "Arrange the cooked shrimp, peppers and onions over cooked rice.",
+      "Spoon salsa over the bowl."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 5
+  },
+  {
+    "title": "Salmon Rice Bowl",
+    "slug": "salmon-rice-bowl",
+    "category": "Dinner",
+    "description": "Contains soy sauce. Omit it for a soy sauce allergy. Dillon Swinney (@builtbydillonn) estimates 585–700 kcal and 40–55 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 6
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "salmon",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz salmon",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "rice",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup rice"
+      },
+      {
+        "name": "cucumber",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "cucumber"
+      },
+      {
+        "name": "soy sauce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "soy sauce",
+        "note": "contains soy, omit for soy sauce allergy"
+      },
+      {
+        "name": "sriracha",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "sriracha"
+      }
+    ],
+    "instructions": [
+      "Place cooked salmon and cucumber over cooked rice.",
+      "Finish with sriracha and, if suitable, the soy sauce."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 5
+  },
+  {
+    "title": "Turkey Burger Bowl",
+    "slug": "turkey-burger-bowl",
+    "category": "Dinner",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 480–565 kcal and 35–45 g protein per bowl. Timing assumes cooked ingredients are ready.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 7
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "93/7 ground turkey",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz 93/7 ground turkey",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "air-fried potatoes",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup air-fried potatoes"
+      },
+      {
+        "name": "pickles",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "pickles"
+      },
+      {
+        "name": "lettuce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "lettuce"
+      },
+      {
+        "name": "mustard",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "mustard"
+      },
+      {
+        "name": "ketchup",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "ketchup"
+      }
+    ],
+    "instructions": [
+      "Combine the air-fried potatoes and cooked ground turkey in a bowl.",
+      "Add lettuce and pickles. Finish with mustard and ketchup."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 6
+  },
+  {
+    "title": "No-Cook Rotisserie Chicken Bowl",
+    "slug": "no-cook-rotisserie-chicken-bowl",
+    "category": "Lunch",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 510–605 kcal and 55–70 g protein per bowl.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 8
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 3,
+    "cook_time_minutes": 2,
+    "total_time_minutes": 5,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "rotisserie chicken",
+        "quantity": 6,
+        "unit": "oz",
+        "optional": false,
+        "scalable": true,
+        "source_text": "6–8 oz rotisserie chicken",
+        "note": "6–8 oz per bowl, scaled from 6 oz"
+      },
+      {
+        "name": "microwave rice",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup microwave rice"
+      },
+      {
+        "name": "greens",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "greens"
+      },
+      {
+        "name": "hot sauce",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "hot sauce"
+      }
+    ],
+    "instructions": [
+      "Heat the microwave rice according to the package directions.",
+      "Pull the rotisserie chicken into pieces and add to the rice with greens. Finish with hot sauce."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 4
+  },
+  {
+    "title": "Egg Scramble Bowl",
+    "slug": "egg-scramble-bowl",
+    "category": "Breakfast",
+    "description": "Dillon Swinney (@builtbydillonn) estimates 490 kcal and 45 g protein per bowl. Timing assumes prepared potatoes.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 9
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 5,
+    "cook_time_minutes": 8,
+    "total_time_minutes": 13,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "eggs",
+        "quantity": 3,
+        "unit": "",
+        "optional": false,
+        "scalable": true,
+        "source_text": "3 eggs"
+      },
+      {
+        "name": "egg whites",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup egg whites"
+      },
+      {
+        "name": "potatoes",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "potatoes"
+      },
+      {
+        "name": "peppers",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "peppers"
+      },
+      {
+        "name": "salsa",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "salsa"
+      }
+    ],
+    "instructions": [
+      "Scramble the whole eggs and egg whites together until set.",
+      "Combine with prepared potatoes and peppers, then top with salsa."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 5
+  },
+  {
+    "title": "Greek Yogurt Bowl",
+    "slug": "greek-yogurt-bowl",
+    "category": "Breakfast",
+    "description": "With protein powder, the creator estimates 455 kcal and 50 g protein. Dillon Swinney (@builtbydillonn) estimates 335 kcal and 25 g protein per bowl.",
+    "source": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7yg0QA4Me/",
+      "author": "@builtbydillonn",
+      "bowl": 10
+    },
+    "original_servings": 1,
+    "prep_time_minutes": 3,
+    "cook_time_minutes": 0,
+    "total_time_minutes": 3,
+    "difficulty": "Easy",
+    "estimated_fields": [
+      "prep_time_minutes",
+      "cook_time_minutes",
+      "total_time_minutes",
+      "difficulty"
+    ],
+    "ingredients": [
+      {
+        "name": "nonfat Greek yogurt",
+        "quantity": 1,
+        "unit": "cup",
+        "optional": false,
+        "scalable": true,
+        "source_text": "1 cup nonfat Greek yogurt"
+      },
+      {
+        "name": "berries",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "berries"
+      },
+      {
+        "name": "honey",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "honey"
+      },
+      {
+        "name": "granola",
+        "quantity": null,
+        "unit": "",
+        "optional": false,
+        "scalable": false,
+        "source_text": "a little granola",
+        "note": "a little"
+      },
+      {
+        "name": "protein powder",
+        "quantity": 1,
+        "unit": "scoop",
+        "optional": true,
+        "scalable": true,
+        "source_text": "1 scoop protein powder"
+      }
+    ],
+    "instructions": [
+      "Spoon the yogurt into a bowl. For the higher-protein version, mix in the protein powder.",
+      "Add berries, a drizzle of honey and a little granola."
+    ],
+    "image": null,
+    "schema_version": 2,
+    "ingredient_count": 4
   }
 ]
